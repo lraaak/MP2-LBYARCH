@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MP2-LBYARCH/MP2-LBYARCH.vcxproj" />
+  <Project Path="MP2-LBYARCH/MP2-LBYARCH.vcxproj" Id="a3921e1f-f687-4b09-8dd9-b29ccd92d75d" />
 </Solution>
