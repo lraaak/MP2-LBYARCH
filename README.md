@@ -1,6 +1,11 @@
-# MP2 - Dot Product (C and x86-64)
+# x86-to-C interface programming project - Dot Product (C and x86-64)
 
 Single-precision floating-point dot product kernel written in C and x86-64 assembly (NASM) using scalar SIMD registers (`xmm0`, `xmm1`) and scalar SIMD floating-point instructions (`movss`, `mulss`, `addss`).
+
+## Authors:
+
+Atienza, Lorenzo A.
+Divinagracia, Karl Matthew T.
 
 ## Comparative Execution Time
 
