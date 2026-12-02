@@ -46,4 +46,4 @@ Both the C and x86-64 kernels produce identical `sdot` values for all tested vec
 
 ## Video Walkthrough
 
-- [Source Code, Compilation, and Execution Video](LINK_HERE)
+- [Source Code, Compilation, and Execution Video](https://youtu.be/6-bjyFVvknc)
