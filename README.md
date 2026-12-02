@@ -5,6 +5,7 @@ Single-precision floating-point dot product kernel written in C and x86-64 assem
 ## Authors:
 
 Atienza, Lorenzo A.
+
 Divinagracia, Karl Matthew T.
 
 ## Comparative Execution Time
